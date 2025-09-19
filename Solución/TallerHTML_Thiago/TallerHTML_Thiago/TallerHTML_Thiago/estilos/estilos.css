@@ -1,0 +1,23 @@
+
+.general{
+    background-color: white;
+    font: Arial; 
+    font-size: 14px;
+}
+.subtitulo{
+    font-weight: bold;
+}
+.EspecialDesarrollo{
+    color: #00ff00;
+    font-weight: bold;
+}
+.EspecialLenguajes{
+    color: #0000C0;
+    font-weight: bold;
+}
+.Caja{
+    
+    border: 1px solid black;
+    padding: 10px;
+    background-color: lightgray;
+}

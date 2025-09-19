@@ -1,0 +1,59 @@
+Visual Basic
+
+Mastering Microsoft Visual Basic - Fundamentals (curso oficial)
+
+Resumen
+Este curso ha sido especialmente diseñado para programadores sin experiencia previa en el 
+desarrollo de aplicaciones Windows con Microsoft Visual Basic.
+
+Dirigido a
+Desarrolladores de aplicaciones en un ambiente Windows, responsables por el desarrollo y 
+mantención de ellas, así como a los candidatos a la certificación internacional MCSD 
+(Microsoft Certified Solution Developer)
+
+
+Mastering Microsoft Visual Basic (curso oficial)
+
+Resumen
+Este curso tiene por objetivo entregar al participante los conocimientos teóricos y la 
+práctica necesaria para desempeñar exitosamente la función de programación en un ambiente 
+Visual Basic, aprovechando en forma eficiente sus diversas características y funciones.
+
+Dirigido a
+Desarrolladores de aplicaciones en un ambiente Windows, responsables por el desarrollo y 
+mantención de ellas, así como a los candidatos a la certificación internacional MCSD 
+(Microsoft Certified Solution Developer).
+
+
+Visual C++
+
+Mastering MFC Fundamentals Using Microsoft Visual C++ (curso ofical)
+
+Este curso cubre los fundamentos de la biblioteca Microsoft® Foundation Class (MFC). Este es 
+un curso inicial a Microsoft Visual C++® / MFC y tiene como objetivo familiarizar al programador 
+con el sistema de desarrollo visual Microsoft Developer Studio™ y enseñar a crear aplicaciones 
+SDI ( single document interface) usando la MFC y el sistema de desarrollo Visual C++.
+
+
+Mastering MFC Development Using Microsoft Visual C++ (curso ofical))
+
+El objetivo primario de este curso es enseñar a los estudiantes a desarrollar aplicaciones y 
+componentes para bases de datos front end e Internet usando el sistema de desarrollo Microsoft® 
+Visual C++® , Microsoft Foundation Classes (MFC), Active Template Library (ATL), y tecnologías 
+COM (Component Object Model ).
+
+
+Resumen
+Este curso enseña a los participantes a desarrollar aplicaciones en el lenguaje Java usando 
+los estándares establecidos en el Java Development Kit (JDK) v.1.2 (JAVA 2). En el curso se 
+hará especial hincapié en aplicaciones sobre programación distribuida y acceso a bases de datos.
+
+Dirigido a
+Este curso está orientado a programadores con experiencia en un lenguaje de programación 
+estructurado y algún conocimiento del OOP.
+ 
+Resumen
+El lenguaje de programación de páginas web o lenguaje HTML (HyperText Markup Language), es un 
+lenguaje de programación sencillo, que permite la transmisión de los códigos de «hipertexto» 
+a través de la WWW. En este curso se introducen, desarrollan y aplican los conceptos y 
+elementos de HTML, Dynamic HTML y JavaScript en la creación de páginas Web.

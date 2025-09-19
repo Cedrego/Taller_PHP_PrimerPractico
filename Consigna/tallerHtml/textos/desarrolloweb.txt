@@ -1,0 +1,56 @@
+Desarrollo de proyectos de Bases de Datos para Web
+
+Descripción
+La utilización de tecnologías de Bases de Datos permite disponer de contenido apto para ser 
+publicado mediante Internet e Intranets, ya sean sistemas de bases de datos convencionales, 
+como también Datawarehouses y Bases Documentales. La tendencia que se vislumbra en el 
+desarrollo de proyectos Web, consiste en el uso masivo de información disponible en sistemas 
+de bases de datos. Esto implica la aparición de nuevos paradigmas para el desarrollo de 
+proyectos vinculados al Web. Este curso tiene por principales objetivos el introducir los 
+conceptos metodológicos fundamentales para el desarrollo de proyectos Web, basados en bases 
+de datos.
+
+Duración
+80 horas.
+
+Contenido
+Componentes arquitectónicos del Web:
+Clientes.
+Servidores.
+Gateways.
+Protocolos.
+Metodologías aplicables.
+Conceptos de Ingeniería de Software para proyectos de desarrollo en el Web.
+Aspectos técnicos
+Lenguajes de programación para Web y visualización de datos.
+Interfaces de conectividad a sistemas de bases de datos.
+Seguridad.
+Administración.
+Configuración y mantenimiento.
+Tuning y troubleshooting.
+Taller.
+
+Tecnologías para el desarrollo de Sitios Web interactivos
+
+Descripción
+En este curso se presentan los conceptos fundamentales para el desarrollo de Sitios Web 
+interactivos y las distintas tecnologías disponibles para el desarrollo de clientes y 
+servidores, así como las herramientas para el mantenimiento y la auditoría de los mismos.
+
+Duración
+40 horas.
+
+Contenido
+Introducción.
+Sitios interactivos
+Arquitectura cliente/servidor
+Tecnologías de desarrollo (Servidores activos, CGI)
+Desarrollo del Cliente
+FrontPage
+JavaScript
+Desarrollo del Servidor
+Manejo de Bases de Datos (SQL Server)
+Desarrollo de ASPs (InterDev)
+Herramientas para mantenimiento y auditoría de sitios
+Internet Information Server
+Site Server
